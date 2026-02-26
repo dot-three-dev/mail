@@ -1,0 +1,16 @@
+node_modules/
+.svelte-kit/
+build/
+dist/
+.env
+.env.*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.db
+*.sqlite
+data/
+.DS_Store
+Thumbs.db

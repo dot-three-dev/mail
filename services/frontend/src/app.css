@@ -1,0 +1,49 @@
+:root {
+	--color-primary: #3b82f6;
+	--color-secondary: #6366f1;
+	--color-success: #22c55e;
+	--color-warning: #f59e0b;
+	--color-error: #ef4444;
+	--color-background: #ffffff;
+	--color-surface: #f9fafb;
+	--color-text: #111827;
+	--color-text-muted: #6b7280;
+	--color-border: #e5e7eb;
+	--font-family: system-ui, -apple-system, sans-serif;
+	--font-size-base: 16px;
+	--border-radius: 6px;
+	--spacing-unit: 4px;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: var(--font-family);
+	font-size: var(--font-size-base);
+	color: var(--color-text);
+	background-color: var(--color-background);
+	line-height: 1.5;
+}
+
+a {
+	color: var(--color-primary);
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+button {
+	font-family: inherit;
+	cursor: pointer;
+}
+
+input, textarea, select {
+	font-family: inherit;
+	font-size: inherit;
+}
